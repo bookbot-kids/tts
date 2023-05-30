@@ -1,0 +1,34 @@
+{
+  "format": "file-parts-v1",
+  "filename": "tensorflow.dll",
+  "size": 218915840,
+  "sha256": "a3281c531e31a653109dacc4a1de857eb0938da431b127fd31cc475a61768faf",
+  "part_size": 50331648,
+  "parts": [
+    {
+      "name": "part-000001.bin",
+      "size": 50331648,
+      "sha256": "2cbf5cd6f0af699d71f409786b58c2eecf36610efcc5357cb8fab428f6d7ecde"
+    },
+    {
+      "name": "part-000002.bin",
+      "size": 50331648,
+      "sha256": "10784d6d90806643f5433caeb9da63b36575e90330dee0e4ece5e0fb6c70bf71"
+    },
+    {
+      "name": "part-000003.bin",
+      "size": 50331648,
+      "sha256": "b4410b69246d289987781ad4699220bda899fd311719d381c6ff34de58a1d08b"
+    },
+    {
+      "name": "part-000004.bin",
+      "size": 50331648,
+      "sha256": "10d7376023e7cdffcba8e3d238c6014124f2ca2c1816c7b48f47f9da6ef804b8"
+    },
+    {
+      "name": "part-000005.bin",
+      "size": 17589248,
+      "sha256": "b811b72f7a946df4a0f3ad1a41b50f6f868e7aba32b9ea5ff6a218bdc5f67cbf"
+    }
+  ]
+}
